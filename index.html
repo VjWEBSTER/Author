@@ -29,6 +29,7 @@
 {"@type":"Person","@id":"https://vjwebster.github.io/Author/#author","name":"VJ Webster","jobTitle":"Author","description":"Romance suspense author, based in Melbourne, Australia.","url":"https://vjwebster.github.io/Author/","image":"https://vjwebster.github.io/Author/og-image.jpg"},
 {"@type": "Book", "name": "The Weight of Watching", "author": {"@id": "https://vjwebster.github.io/Author/#author"}, "genre": "Suspense romance", "inLanguage": "en", "image": "https://vjwebster.github.io/Author/cover-watching.jpg", "isPartOf": "The Weight of Series"},
 {"@type": "Book", "name": "The Weight of a Stranger", "author": {"@id": "https://vjwebster.github.io/Author/#author"}, "genre": "Suspense romance", "inLanguage": "en", "image": "https://vjwebster.github.io/Author/cover-stranger.jpg", "isPartOf": "The Weight of Series"},
+{"@type": "Book", "name": "The Weight of Two Truths", "author": {"@id": "https://vjwebster.github.io/Author/#author"}, "genre": "Suspense romance", "inLanguage": "en", "image": "https://vjwebster.github.io/Author/cover-twotruths.jpg", "isPartOf": "The Weight of Series"},
 {"@type": "Book", "name": "Beyond the Cathedral Walls", "author": {"@id": "https://vjwebster.github.io/Author/#author"}, "genre": "Suspense romance", "inLanguage": "en", "image": "https://vjwebster.github.io/Author/cover-cathedral.jpg", "isPartOf": "The Beyond Series"},
 {"@type": "Book", "name": "Beyond the First Betrayal", "author": {"@id": "https://vjwebster.github.io/Author/#author"}, "genre": "Suspense romance", "inLanguage": "en", "image": "https://vjwebster.github.io/Author/cover-betrayal.jpg", "isPartOf": "The Beyond Series"},
 {"@type": "Book", "name": "Beyond the Chambers", "author": {"@id": "https://vjwebster.github.io/Author/#author"}, "genre": "Suspense romance", "inLanguage": "en", "image": "https://vjwebster.github.io/Author/cover-chambers.jpg", "isPartOf": "The Beyond Series"},
@@ -96,7 +97,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .bk-hook{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.2rem;color:var(--rose);margin:2px 0 8px;line-height:1.3}
 .shelf{background:linear-gradient(180deg,var(--ink-2),var(--ink));padding:64px 0 56px}
 .shelf-label{text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.5rem;color:var(--ivory);margin-bottom:28px}
-.shelf-row{display:grid;grid-template-columns:repeat(7,1fr);gap:16px}
+.shelf-row{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}
 .sh{display:block;transition:transform .25s,box-shadow .25s;box-shadow:0 14px 30px rgba(0,0,0,.55);border-radius:3px;overflow:hidden}
 .sh:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(0,0,0,.65)}
 .sh img{width:100%;height:auto;display:block}
@@ -129,7 +130,6 @@ article.book:nth-of-type(even) .book-cover{order:2}
 .series h3{font-size:clamp(1.8rem,3vw,2.4rem);color:var(--ink);text-align:center}
 .series-sub{text-align:center;color:var(--muted);max-width:560px;margin:8px auto 32px}
 .bk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;max-width:1160px;margin:0 auto}
-.series:nth-of-type(1) .bk-grid{max-width:780px}
 .bk-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .bk{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:18px;box-shadow:0 10px 30px rgba(15,20,32,.06)}
 .bk-cover{max-width:260px;margin:0 auto;width:100%}
@@ -277,55 +277,62 @@ footer p+p{margin-top:8px}
 </div>
 
 <!-- SHELF -->
-<section class="shelf"><div class="container"><p class="shelf-label">Seven novels. One brand of danger.</p><div class="shelf-row"><a class="sh" href="#books"><picture><source srcset="shelf-watching.webp" type="image/webp"><img src="shelf-watching.jpg" width="300" height="480" loading="lazy" alt="The Weight of Watching by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-stranger.webp" type="image/webp"><img src="shelf-stranger.jpg" width="300" height="480" loading="lazy" alt="The Weight of a Stranger by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-cathedral.webp" type="image/webp"><img src="shelf-cathedral.jpg" width="300" height="480" loading="lazy" alt="Beyond the Cathedral Walls by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-betrayal.webp" type="image/webp"><img src="shelf-betrayal.jpg" width="300" height="480" loading="lazy" alt="Beyond the First Betrayal by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-chambers.webp" type="image/webp"><img src="shelf-chambers.jpg" width="300" height="480" loading="lazy" alt="Beyond the Chambers by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-flightplan.webp" type="image/webp"><img src="shelf-flightplan.jpg" width="300" height="480" loading="lazy" alt="Beyond the Flight Plan by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-ghost.webp" type="image/webp"><img src="shelf-ghost.jpg" width="300" height="480" loading="lazy" alt="Three Years a Ghost by VJ Webster, book cover"></picture></a></div></div></section>
+<section class="shelf"><div class="container"><p class="shelf-label">Eight novels. One brand of danger.</p><div class="shelf-row"><a class="sh" href="#books"><picture><source srcset="shelf-watching.webp" type="image/webp"><img src="shelf-watching.jpg" width="300" height="480" loading="lazy" alt="The Weight of Watching by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-stranger.webp" type="image/webp"><img src="shelf-stranger.jpg" width="300" height="480" loading="lazy" alt="The Weight of a Stranger by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-cathedral.webp" type="image/webp"><img src="shelf-cathedral.jpg" width="300" height="480" loading="lazy" alt="Beyond the Cathedral Walls by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-betrayal.webp" type="image/webp"><img src="shelf-betrayal.jpg" width="300" height="480" loading="lazy" alt="Beyond the First Betrayal by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-chambers.webp" type="image/webp"><img src="shelf-chambers.jpg" width="300" height="480" loading="lazy" alt="Beyond the Chambers by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-flightplan.webp" type="image/webp"><img src="shelf-flightplan.jpg" width="300" height="480" loading="lazy" alt="Beyond the Flight Plan by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-ghost.webp" type="image/webp"><img src="shelf-ghost.jpg" width="300" height="480" loading="lazy" alt="Three Years a Ghost by VJ Webster, book cover"></picture></a><a class="sh" href="#books"><picture><source srcset="shelf-twotruths.webp" type="image/webp"><img src="shelf-twotruths.jpg" width="300" height="480" loading="lazy" alt="The Weight of Two Truths by VJ Webster, book cover"></picture></a></div></div></section>
 
 <!-- BOOKS -->
 <section id="books">
 <div class="container">
 <div class="gold-rule"></div>
 <h2 class="section-title">The Novels</h2>
-<p class="section-sub">Seven stories of romance and suspense. Buy direct for an instant download, or read on Kindle and in paperback from Amazon.</p>
+<p class="section-sub">Eight stories of romance and suspense. Buy direct for an instant download, or read on Kindle and in paperback from Amazon.</p>
 <div class="series"><h3>The Weight of Series</h3><p class="series-sub">Romance suspense that follows the people who watch, and the people who are watched.</p><div class="bk-grid"><article class="bk">
   <div class="bk-cover"><picture><source srcset="cover-watching.webp" type="image/webp"><img src="cover-watching.jpg" width="800" height="1280" loading="lazy" alt="Cover of The Weight of Watching by VJ Webster"></picture></div>
   <div class="bk-body">
     <h4>The Weight of Watching</h4>
-    <p class="bk-hook">He was sent to watch her. Nobody warned him to stay away.</p><p>Lukas Kincaid is sent to Munich to watch Nadia Kessler. What he finds is a woman being squeezed by a data broker, and a job that stops being only a job.</p>
+    <p class="bk-hook">The truth was never the danger.<br>The silence was.</p><p>Blending emotional depth, espionage intrigue, and an unforgettable slow burn romance, The Weight of Watching asks a powerful question: How do you learn to trust someone when survival has always depended on staying silent?</p>
     <div class="bk-btns"><span class="soon">Direct download coming soon</span><a class="btn btn-outline" href="#" data-link="a_watching">Kindle and paperback</a></div>
   </div>
 </article><article class="bk">
   <div class="bk-cover"><picture><source srcset="cover-stranger.webp" type="image/webp"><img src="cover-stranger.jpg" width="800" height="1280" loading="lazy" alt="Cover of The Weight of a Stranger by VJ Webster"></picture></div>
   <div class="bk-body">
     <h4>The Weight of a Stranger</h4>
-    <p class="bk-hook">She trusted a stranger with the truth. He had his own.</p><p>Dr. Georgia Leroy is asked to tell the truth about a powerful man, in public and under oath. It could free her and Austin Collins. It could also cost them each other.</p>
+    <p class="bk-hook">She saved a stranger's life.<br>Someone spent five years making her regret it.</p><p>Blending emotional depth, slow burn romance, and high stakes conspiracy, The Weight of a Stranger asks a haunting question: How much of your life would you sacrifice to expose a truth powerful people are willing to kill to protect?</p>
     <div class="bk-btns"><span class="soon">Direct download coming soon</span><a class="btn btn-outline" href="#" data-link="a_stranger">Kindle and paperback</a></div>
+  </div>
+</article><article class="bk">
+  <div class="bk-cover"><picture><source srcset="cover-twotruths.webp" type="image/webp"><img src="cover-twotruths.jpg" width="800" height="1280" loading="lazy" alt="Cover of The Weight of Two Truths by VJ Webster"></picture></div>
+  <div class="bk-body">
+    <h4>The Weight of Two Truths</h4>
+    <p class="bk-hook">The most dangerous secret in the White House<br>isn't a matter of state.</p><p>A powerful romantic suspense novel of lost love, hidden family secrets, and second chances, The Weight of Two Truths explores what happens when the greatest act of love is no longer keeping a secret, but finally telling it.</p>
+    <div class="bk-btns"><span class="soon">Direct download coming soon</span><a class="btn btn-outline" href="#" data-link="a_twotruths">Kindle and paperback</a></div>
   </div>
 </article></div></div>
 <div class="series"><h3>The Beyond Series</h3><p class="series-sub">Conspiracies, courtrooms and betrayals, where the truth is always one door further.</p><div class="bk-grid"><article class="bk">
   <div class="bk-cover"><picture><source srcset="cover-cathedral.webp" type="image/webp"><img src="cover-cathedral.jpg" width="800" height="1280" loading="lazy" alt="Cover of Beyond the Cathedral Walls by VJ Webster"></picture></div>
   <div class="bk-body">
     <h4>Beyond the Cathedral Walls</h4>
-    <p class="bk-hook">Some sins are forgiven. Others are paid for every month.</p><p>A cardinal's secret has been quietly paid for, month after month. When Clarice Bennett and Sister Layla Miller follow the money, they find a family that was never meant to be found.</p>
+    <p class="bk-hook">Some silences protect us.<br>Some only protect them.</p><p>A powerful conspiracy thriller of hidden identities, forbidden truths, and a family secret buried deep within the Vatican, Beyond the Cathedral Walls explores the difference between the silence that protects us and the silence that costs us everything.</p>
     <div class="bk-btns"><a class="btn btn-dark" href="#" data-link="p_cathedral">Buy direct, A$5.49</a><a class="btn btn-outline" href="#" data-link="a_cathedral">Kindle and paperback</a></div>
   </div>
 </article><article class="bk">
   <div class="bk-cover"><picture><source srcset="cover-betrayal.webp" type="image/webp"><img src="cover-betrayal.jpg" width="800" height="1280" loading="lazy" alt="Cover of Beyond the First Betrayal by VJ Webster"></picture></div>
   <div class="bk-body">
     <h4>Beyond the First Betrayal</h4>
-    <p class="bk-hook">Thirty five minutes are missing from the record. One woman knows why.</p><p>Analyst Eva Reyes finds thirty five minutes erased from an official log. The gap leads to an operative struck from the record, and to a truth that starts to touch Eva's own life.</p>
+    <p class="bk-hook">Thirty five minutes went missing.<br>So did the woman they belonged to.</p><p>A gripping political conspiracy thriller infused with emotional depth, slow burn romance, and shocking family secrets, Beyond the First Betrayal explores the price of truth when the people hiding it are the ones you trusted most.</p>
     <div class="bk-btns"><a class="btn btn-dark" href="#" data-link="p_betrayal">Buy direct, A$5.49</a><a class="btn btn-outline" href="#" data-link="a_betrayal">Kindle and paperback</a></div>
   </div>
 </article><article class="bk">
   <div class="bk-cover"><picture><source srcset="cover-chambers.webp" type="image/webp"><img src="cover-chambers.jpg" width="800" height="1280" loading="lazy" alt="Cover of Beyond the Chambers by VJ Webster"></picture></div>
   <div class="bk-body">
     <h4>Beyond the Chambers</h4>
-    <p class="bk-hook">The evidence is missing. The judge knows where it went.</p><p>Marina Vale is on trial for manslaughter, and the evidence that supports her has vanished. The judge presiding knows where it went, and why he cannot say.</p>
+    <p class="bk-hook">He buried the evidence.<br>He can't bury the truth.</p><p>A gripping legal thriller infused with emotional depth, moral ambiguity, and a powerful second chance romance, Beyond the Chambers asks a haunting question: How far would you go to save the person you never stopped loving?</p>
     <div class="bk-btns"><a class="btn btn-dark" href="#" data-link="p_chambers">Buy direct, A$5.49</a><a class="btn btn-outline" href="#" data-link="a_chambers">Kindle and paperback</a></div>
   </div>
 </article><article class="bk">
   <div class="bk-cover"><picture><source srcset="cover-flightplan.webp" type="image/webp"><img src="cover-flightplan.jpg" width="800" height="1280" loading="lazy" alt="Cover of Beyond the Flight Plan by VJ Webster"></picture></div>
   <div class="bk-body">
     <h4>Beyond the Flight Plan</h4>
-    <p class="bk-hook">Every flight plan hides a destination.</p><p>Some journeys are planned long before takeoff, and some secrets travel with the passengers.</p>
+    <p class="bk-hook">One affair changed everything.<br>The conspiracy was already in motion.</p><p>A gripping romantic suspense thriller of forbidden desire, corporate conspiracy, and family betrayal, Beyond the Flight Plan explores what happens when telling the truth costs more than keeping the secret.</p>
     <div class="bk-btns"><a class="btn btn-dark" href="#" data-link="p_flightplan">Buy direct, A$5.49</a><a class="btn btn-outline" href="#" data-link="a_flightplan">Kindle and paperback</a></div>
   </div>
 </article></div></div>
@@ -333,7 +340,7 @@ footer p+p{margin-top:8px}
   <div class="bk-cover"><picture><source srcset="cover-ghost.webp" type="image/webp"><img src="cover-ghost.jpg" width="800" height="1280" loading="lazy" alt="Cover of Three Years a Ghost by VJ Webster"></picture></div>
   <div class="bk-body">
     <h4>Three Years a Ghost</h4>
-    <p class="bk-hook">He came home from the dead. Someone had already taken his place.</p><p>Three years after the mission that should have killed him, Jason Hale comes home to a life that moved on. Someone planned that mission, and The Architect does not like loose ends.</p>
+    <p class="bk-hook">He was missing for three years.<br>Someone wants him gone again.</p><p>Blending emotional depth, military suspense, and an unforgettable family drama, Three Years a Ghost asks a haunting question: What if coming home was only the beginning of the fight?</p>
     <div class="bk-btns"><a class="btn btn-dark" href="#" data-link="p_ghost">Buy direct, A$5.49</a><a class="btn btn-outline" href="#" data-link="a_ghost">Kindle and paperback</a></div>
   </div>
 </article></div></div>
@@ -368,8 +375,9 @@ footer p+p{margin-top:8px}
   <div>
     <p class="eyebrow" style="color:var(--burgundy);margin-bottom:12px">About the author</p>
     <h2>Hello, I am VJ Webster</h2>
-    <p>I write romance suspense from Melbourne, Australia. I began writing at 64, after retiring from full time work, and I have loved every page since.</p>
-    <p>My stories are for readers who want intelligent characters, real emotion and a plot that keeps them guessing right to the last chapter.</p>
+    <p>VJ Webster writes romantic suspense where passion and peril walk hand in hand. His novels blend psychological tension, forbidden desire, and high stakes intrigue, drawing readers into worlds where secrets refuse to stay buried and every choice carries consequences.</p>
+    <p>Known for his emotionally rich storytelling and compelling characters, Webster explores the delicate boundaries between trust and betrayal, love and obsession, redemption and regret. His stories keep readers turning pages with unexpected twists while delivering the emotional depth that lingers long after the final chapter.</p>
+    <p>Based in Melbourne, Australia, Webster brings a lifetime of experience and insight to his writing. He writes for readers who crave intelligent characters, authentic emotion, and suspenseful stories that remain impossible to forget.</p>
     <p class="sig">VJ Webster</p>
   </div>
 </div>
@@ -449,7 +457,8 @@ var LINKS = {
   a_betrayal: "",
   a_chambers: "",
   a_flightplan: "",
-  a_ghost: ""
+  a_ghost: "",
+  a_twotruths: ""
 };
 var CONTACT_EMAIL = "";
 
