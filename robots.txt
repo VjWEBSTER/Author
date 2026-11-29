@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://vjwebster.github.io/Author/sitemap.xml
