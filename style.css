@@ -183,8 +183,10 @@ details p{padding:0 26px 24px;color:var(--muted)}
 .sample h2{font-size:clamp(1.8rem,3vw,2.5rem);color:var(--ink);text-align:center;margin-bottom:10px}
 .sample .section-sub{margin-bottom:36px}
 .excerpt{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.28rem;line-height:1.75;color:#2A2D36}
+.excerpt h3.ch{font-size:1.5rem;text-align:center;color:var(--ink);margin:2.2em 0 1em}
+.excerpt h3.ch:first-child{margin-top:0}
 .excerpt p{margin-bottom:1em;text-indent:1.4em}
-.excerpt p:first-child,.excerpt p.sb+p{text-indent:0}
+.excerpt h3+p,.excerpt p.sb+p{text-indent:0}
 .excerpt p.sb{text-indent:0;text-align:center;color:var(--gold-deep);letter-spacing:.3em}
 .excerpt-end{text-align:center;margin-top:34px;padding-top:30px;border-top:1px solid var(--line)}
 .excerpt-end p{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.4rem;color:var(--ink);margin-bottom:18px}
