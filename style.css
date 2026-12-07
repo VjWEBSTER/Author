@@ -343,3 +343,19 @@ footer a:hover{color:var(--gold-soft)}
 @media(max-width:700px){.pb-card h3{min-height:0}}
 .nav a{white-space:nowrap}
 @media(min-width:901px) and (max-width:1120px){.nav{gap:18px}.nav a{font-size:.9rem}.nav .btn{padding:9px 16px}.brand img{width:150px;height:auto}}
+
+/* hero v2: art banner */
+.hero2{background:#070D14 url(hero-bg.jpg) center top/max(100%,1100px) auto no-repeat;background-image:image-set(url(hero-bg.webp) type("image/webp"),url(hero-bg.jpg) type("image/jpeg"));position:relative;padding:72px 0 0;text-align:center;overflow:hidden}
+.hero2::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 60% at 50% 38%,rgba(7,13,20,.86),rgba(7,13,20,.35) 70%,transparent 100%),linear-gradient(180deg,rgba(7,13,20,.2),rgba(7,13,20,.0) 40%,rgba(7,13,20,.92) 100%);pointer-events:none}
+.hero2-in{position:relative;z-index:1;max-width:760px}
+.hero2 h1{font-size:clamp(3rem,7vw,5.8rem);margin-bottom:10px;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero2-sub{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--ivory);margin-bottom:18px}
+.hero2 .lede{margin:0 auto 30px;max-width:32em}
+.hero2 .btn-row{justify-content:center}
+.hero2 .fine{margin-top:20px}
+.hero2-covers{position:relative;z-index:1;margin-top:46px;padding-bottom:44px}
+.hero2-covers .shelf-row{align-items:end}
+.hero2-covers .sh img{box-shadow:0 14px 34px rgba(0,0,0,.6)}
+@media(max-width:900px){.hero2{padding:44px 0 0;background-position:22% top;background-size:900px auto}.hero2-covers{margin-top:32px;padding-bottom:30px}}
+.hero2 h1 em{background:linear-gradient(180deg,#FFE29A,var(--gold) 55%,#C98A2E);-webkit-background-clip:text;background-clip:text}
+.hero2 h1 em{background-image:linear-gradient(180deg,#FFE9A8 25%,#F0B955 60%,#DAA246)}
