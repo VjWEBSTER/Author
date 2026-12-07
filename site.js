@@ -53,3 +53,18 @@
     if (foot) new IntersectionObserver(function(es){ hideFoot = es[0].isIntersecting; upd(); }).observe(foot);
   }
 })();
+
+(function(){
+  var st=document.querySelector('[data-stage]'); if(!st) return;
+  var items=[].slice.call(st.querySelectorAll('.hs')); if(items.length<2) return;
+  var i=0,t=null;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(n){items[i].classList.remove('on');items[i].setAttribute('tabindex','-1');i=n;items[i].classList.add('on');items[i].removeAttribute('tabindex');}
+  function next(){show((i+1)%items.length);}
+  function start(){if(reduce||t)return;t=setInterval(next,4200);}
+  function stop(){clearInterval(t);t=null;}
+  st.addEventListener('mouseenter',stop);st.addEventListener('mouseleave',start);
+  st.addEventListener('focusin',stop);st.addEventListener('focusout',start);
+  document.addEventListener('visibilitychange',function(){document.hidden?stop():start();});
+  start();
+})();
